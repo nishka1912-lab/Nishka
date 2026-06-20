@@ -1,0 +1,1074 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nishka Shah | Pharmacy Professional & Healthcare Operator</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1a3a5c;
+            --primary-light: #2c5282;
+            --accent: #4a90a4;
+            --gold: #c9a227;
+            --text: #1a202c;
+            --text-light: #4a5568;
+            --text-muted: #718096;
+            --bg: #ffffff;
+            --bg-soft: #f7fafc;
+            --bg-warm: #fdfbf7;
+            --border: #e2e8f0;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--text);
+            line-height: 1.7;
+            background: var(--bg);
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 500;
+            line-height: 1.3;
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(255,255,255,0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--border);
+            z-index: 1000;
+            padding: 1rem 0;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo-text {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--primary);
+            letter-spacing: 0.5px;
+        }
+
+        .logo-sub {
+            font-size: 0.7rem;
+            font-family: 'Inter', sans-serif;
+            color: var(--text-muted);
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-top: -2px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2.5rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-light);
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: color 0.3s;
+            letter-spacing: 0.5px;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background: linear-gradient(135deg, #f7fafc 0%, #edf2f7 50%, #e2e8f0 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                radial-gradient(circle at 20% 80%, rgba(74, 144, 164, 0.08) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(26, 58, 92, 0.06) 0%, transparent 50%);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 800px;
+            padding: 2rem;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            padding: 0.5rem 1.5rem;
+            border: 1px solid var(--accent);
+            color: var(--accent);
+            font-size: 0.75rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 2rem;
+            border-radius: 2px;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+            font-weight: 500;
+        }
+
+        .hero-tagline {
+            font-size: 1.35rem;
+            color: var(--text-light);
+            font-weight: 300;
+            line-height: 1.8;
+            max-width: 600px;
+            margin: 0 auto 2rem;
+        }
+
+        .hero-divider {
+            width: 60px;
+            height: 2px;
+            background: var(--gold);
+            margin: 0 auto 2rem;
+        }
+
+        .hero-cta {
+            display: inline-flex;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .btn {
+            padding: 0.9rem 2.5rem;
+            text-decoration: none;
+            font-size: 0.85rem;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            transition: all 0.3s;
+            border-radius: 2px;
+            font-weight: 500;
+        }
+
+        .btn-primary {
+            background: var(--primary);
+            color: white;
+            border: 2px solid var(--primary);
+        }
+
+        .btn-primary:hover {
+            background: var(--primary-light);
+            border-color: var(--primary-light);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--primary);
+            border: 2px solid var(--primary);
+        }
+
+        .btn-outline:hover {
+            background: var(--primary);
+            color: white;
+        }
+
+        /* Section Styles */
+        section {
+            padding: 6rem 2rem;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .section-label {
+            font-size: 0.75rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--accent);
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        .section-subtitle {
+            color: var(--text-muted);
+            max-width: 600px;
+            margin: 0 auto;
+            font-size: 1.05rem;
+        }
+
+        /* About Section */
+        .about {
+            background: var(--bg);
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .about-text h3 {
+            font-size: 1.8rem;
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+        }
+
+        .about-text p {
+            color: var(--text-light);
+            margin-bottom: 1.5rem;
+            font-size: 1.05rem;
+        }
+
+        .about-highlights {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .highlight-item {
+            padding: 1.5rem;
+            background: var(--bg-soft);
+            border-left: 3px solid var(--accent);
+        }
+
+        .highlight-item h4 {
+            font-size: 1.1rem;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .highlight-item p {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            margin: 0;
+        }
+
+        .about-visual {
+            position: relative;
+            height: 500px;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .about-visual::before {
+            content: '';
+            position: absolute;
+            width: 200%;
+            height: 200%;
+            background: repeating-linear-gradient(
+                45deg,
+                transparent,
+                transparent 10px,
+                rgba(255,255,255,0.03) 10px,
+                rgba(255,255,255,0.03) 20px
+            );
+            animation: slide 20s linear infinite;
+        }
+
+        @keyframes slide {
+            0% { transform: translate(-50%, -50%); }
+            100% { transform: translate(0, 0); }
+        }
+
+        .visual-content {
+            position: relative;
+            z-index: 1;
+            text-align: center;
+            color: white;
+            padding: 2rem;
+        }
+
+        .visual-content h3 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .visual-content p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        /* Helse Healthcare Section */
+        .helse {
+            background: var(--bg-soft);
+        }
+
+        .helse-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .helse-card {
+            background: white;
+            padding: 3rem;
+            border-radius: 4px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+        }
+
+        .helse-card h3 {
+            font-size: 2rem;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .helse-card .company-tag {
+            color: var(--accent);
+            font-size: 0.85rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 1.5rem;
+            display: block;
+        }
+
+        .helse-card p {
+            color: var(--text-light);
+            margin-bottom: 1.5rem;
+            line-height: 1.8;
+        }
+
+        .helse-stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+            margin-top: 2rem;
+            padding-top: 2rem;
+            border-top: 1px solid var(--border);
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            color: var(--primary);
+            font-weight: 600;
+        }
+
+        .stat-label {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-top: 0.3rem;
+        }
+
+        .helse-visual {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .feature-box {
+            background: white;
+            padding: 2rem;
+            border-radius: 4px;
+            border-left: 4px solid var(--gold);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .feature-box:hover {
+            transform: translateX(5px);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+        }
+
+        .feature-box h4 {
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+            font-size: 1.2rem;
+        }
+
+        .feature-box p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            margin: 0;
+        }
+
+        /* Bridge Section */
+        .bridge {
+            background: var(--bg);
+            position: relative;
+        }
+
+        .bridge-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+        }
+
+        .bridge-card {
+            text-align: center;
+            padding: 3rem 2rem;
+            background: var(--bg-soft);
+            border-radius: 4px;
+            transition: all 0.3s;
+        }
+
+        .bridge-card:hover {
+            background: white;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+            transform: translateY(-5px);
+        }
+
+        .bridge-icon {
+            width: 60px;
+            height: 60px;
+            background: var(--primary);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            margin: 0 auto 1.5rem;
+        }
+
+        .bridge-card h3 {
+            font-size: 1.3rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        .bridge-card p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        /* Vision Section */
+        .vision {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            color: white;
+            text-align: center;
+        }
+
+        .vision .section-label {
+            color: rgba(255,255,255,0.7);
+        }
+
+        .vision .section-title {
+            color: white;
+        }
+
+        .vision .section-subtitle {
+            color: rgba(255,255,255,0.8);
+        }
+
+        .vision-timeline {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 2rem;
+            margin-top: 4rem;
+            text-align: left;
+        }
+
+        .timeline-item {
+            padding: 2rem;
+            background: rgba(255,255,255,0.1);
+            border-radius: 4px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.15);
+        }
+
+        .timeline-year {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            color: var(--gold);
+            margin-bottom: 0.5rem;
+        }
+
+        .timeline-item h4 {
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+            color: white;
+        }
+
+        .timeline-item p {
+            font-size: 0.9rem;
+            color: rgba(255,255,255,0.8);
+            line-height: 1.6;
+        }
+
+        /* Contact Section */
+        .contact {
+            background: var(--bg-warm);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+        }
+
+        .contact-info h3 {
+            font-size: 1.8rem;
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-info p {
+            color: var(--text-light);
+            margin-bottom: 2rem;
+        }
+
+        .contact-detail {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-icon {
+            width: 40px;
+            height: 40px;
+            background: var(--primary);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1rem;
+            flex-shrink: 0;
+        }
+
+        .contact-detail div h4 {
+            font-size: 1rem;
+            color: var(--primary);
+            margin-bottom: 0.2rem;
+        }
+
+        .contact-detail div p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            margin: 0;
+        }
+
+        .contact-form {
+            background: white;
+            padding: 3rem;
+            border-radius: 4px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--text-muted);
+            margin-bottom: 0.5rem;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 1rem;
+            border: 1px solid var(--border);
+            border-radius: 2px;
+            font-family: 'Inter', sans-serif;
+            font-size: 1rem;
+            transition: border-color 0.3s;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--accent);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .btn-submit {
+            width: 100%;
+            padding: 1rem;
+            background: var(--primary);
+            color: white;
+            border: none;
+            border-radius: 2px;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.85rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .btn-submit:hover {
+            background: var(--primary-light);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--primary);
+            color: rgba(255,255,255,0.7);
+            text-align: center;
+            padding: 3rem 2rem;
+        }
+
+        footer p {
+            font-size: 0.9rem;
+        }
+
+        footer .footer-name {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.3rem;
+            color: white;
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-links {
+            margin-top: 1.5rem;
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+        }
+
+        .footer-links a {
+            color: rgba(255,255,255,0.7);
+            text-decoration: none;
+            font-size: 0.85rem;
+            transition: color 0.3s;
+        }
+
+        .footer-links a:hover {
+            color: white;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+
+            .hero-tagline {
+                font-size: 1.1rem;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .about-grid,
+            .helse-grid,
+            .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .bridge-grid,
+            .vision-timeline {
+                grid-template-columns: 1fr;
+            }
+
+            .about-highlights,
+            .helse-stats {
+                grid-template-columns: 1fr;
+            }
+
+            .nav-links {
+                display: none;
+            }
+
+            .hero-cta {
+                flex-direction: column;
+            }
+
+            .btn {
+                width: 100%;
+                text-align: center;
+            }
+        }
+
+        /* Smooth Scroll */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Animation Classes */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <div>
+                <div class="logo-text">Nishka Shah</div>
+                <div class="logo-sub">Pharmacy & Healthcare Operations</div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#helse">Helse Healthcare</a></li>
+                <li><a href="#bridge">The Bridge</a></li>
+                <li><a href="#vision">Vision</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-badge">Pharmacy Professional & Future Operator</div>
+            <h1>Where Pharmaceutical Science<br>Meets Business Legacy</h1>
+            <div class="hero-divider"></div>
+            <p class="hero-tagline">
+                Building a future in healthcare commerce through rigorous education,<br>
+                modern perspective, and the foundation of an established enterprise.
+            </p>
+            <div class="hero-cta">
+                <a href="#about" class="btn btn-primary">Explore My Journey</a>
+                <a href="#contact" class="btn btn-outline">Get in Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">About</span>
+                <h2 class="section-title">The Professional Behind the Vision</h2>
+                <p class="section-subtitle">A pharmacy student building expertise to transform healthcare commerce from the ground up.</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <h3>Education Meets Enterprise</h3>
+                    <p>
+                        I am currently pursuing a degree in Pharmacy, immersing myself in the science, regulation, and patient-care dynamics that drive the healthcare industry. This academic foundation is not just a qualification — it is the lens through which I see the future of pharmaceutical distribution and healthcare commerce.
+                    </p>
+                    <p>
+                        While my education provides the technical depth, my ambition is to bridge that knowledge with operational excellence in the business world. I am not inheriting a legacy; I am preparing to earn my place within it — and expand it.
+                    </p>
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <h4>Pharmacy Education</h4>
+                            <p>Deep study of drug mechanisms, formulations, and regulatory frameworks</p>
+                        </div>
+                        <div class="highlight-item">
+                            <h4>Business Acumen</h4>
+                            <p>Learning supply chain dynamics, relationship management, and trade operations</p>
+                        </div>
+                        <div class="highlight-item">
+                            <h4>Future Operator</h4>
+                            <p>Preparing to lead with modern tools, data-driven decisions, and ethical standards</p>
+                        </div>
+                        <div class="highlight-item">
+                            <h4>Industry Insight</h4>
+                            <p>Understanding both the clinical and commercial sides of healthcare delivery</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="visual-content">
+                        <h3>Pharmacy</h3>
+                        <p>"The delicate balance between science and service, where every molecule matters and every connection counts."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Helse Healthcare Section -->
+    <section class="helse" id="helse">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">The Enterprise</span>
+                <h2 class="section-title">Helse Healthcare Pvt Ltd</h2>
+                <p class="section-subtitle">An established healthcare enterprise with a reputation for reliability and reach.</p>
+            </div>
+            <div class="helse-grid">
+                <div class="helse-card">
+                    <span class="company-tag">Established Pharma Enterprise</span>
+                    <h3>Helse Healthcare Pvt Ltd</h3>
+                    <p>
+                        Helse Healthcare operates at the intersection of pharmaceutical supply and healthcare delivery. We specialize in connecting manufacturers, distributors, and healthcare providers with the products they need — when they need them.
+                    </p>
+                    <p>
+                        With years of operational experience, the company has built a network rooted in trust, compliance, and consistent fulfillment. The foundation is strong. The next chapter is about elevation — through technology, deeper market penetration, and next-generation leadership.
+                    </p>
+                    <div class="helse-stats">
+                        <div class="stat-item">
+                            <div class="stat-number">Gujarat</div>
+                            <div class="stat-label">Primary Operations</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">HQ</div>
+                            <div class="stat-label">Ahmedabad</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">100%</div>
+                            <div class="stat-label">Compliance Focus</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="helse-visual">
+                    <div class="feature-box">
+                        <h4>Pharmaceutical Distribution</h4>
+                        <p>Supplying hospitals, clinics, and pharmacies with quality-assured medicines and healthcare products across the value chain.</p>
+                    </div>
+                    <div class="feature-box">
+                        <h4>Regulatory Adherence</h4>
+                        <p>Operating within strict frameworks of drug control, licensing, and quality standards to ensure every product meets compliance.</p>
+                    </div>
+                    <div class="feature-box">
+                        <h4>Network & Relationships</h4>
+                        <p>Long-standing partnerships with manufacturers and institutional buyers built on reliability, transparency, and timely delivery.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bridge Section -->
+    <section class="bridge" id="bridge">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">The Connection</span>
+                <h2 class="section-title">What I Bring to the Table</h2>
+                <p class="section-subtitle">The unique intersection of pharmaceutical knowledge and modern business sensibility.</p>
+            </div>
+            <div class="bridge-grid">
+                <div class="bridge-card">
+                    <div class="bridge-icon">01</div>
+                    <h3>Scientific Credibility</h3>
+                    <p>My pharmacy education gives me an authentic understanding of the products we trade — not just SKUs, but therapies, formulations, and patient impact.</p>
+                </div>
+                <div class="bridge-card">
+                    <div class="bridge-icon">02</div>
+                    <h3>Digital Mindset</h3>
+                    <p>Bringing modern tools, data analytics, and digital workflows to a traditional trading environment to increase efficiency and transparency.</p>
+                </div>
+                <div class="bridge-card">
+                    <div class="bridge-icon">03</div>
+                    <h3>Fresh Perspective</h3>
+                    <p>Questioning legacy processes, identifying new market opportunities, and positioning the company for emerging healthcare trends.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision Section -->
+    <section class="vision" id="vision">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Future Roadmap</span>
+                <h2 class="section-title">An Ambitious Path Forward</h2>
+                <p class="section-subtitle">From pharmacy student to healthcare operator — a journey mapped with intention.</p>
+            </div>
+            <div class="vision-timeline">
+                <div class="timeline-item">
+                    <div class="timeline-year">Now</div>
+                    <h4>Foundation Building</h4>
+                    <p>Completing pharmacy education while actively learning the operational mechanics of Helse Healthcare from the ground up.</p>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">2026</div>
+                    <h4>Operational Integration</h4>
+                    <p>Assuming active operational roles, modernizing inventory systems, and deepening client relationships.</p>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">2028</div>
+                    <h4>Joint Venture Leadership</h4>
+                    <p>Formalizing a joint venture structure, expanding geographic reach, and introducing specialized healthcare product lines.</p>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">Ongoing</div>
+                    <h4>Continuous Growth</h4>
+                    <p>Strengthening operations, fostering partnerships, and guiding Helse Healthcare toward long-term stability and regional excellence.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Connect</span>
+                <h2 class="section-title">Let's Build the Future Together</h2>
+                <p class="section-subtitle">Whether you are a potential partner, supplier, or simply exploring opportunities in healthcare — I would love to hear from you.</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Get in Touch</h3>
+                    <p>
+                        I am actively building relationships across the healthcare ecosystem. If you are interested in collaboration, supply partnerships, or simply want to connect, reach out.
+                    </p>
+                    <div class="contact-detail">
+                        <div class="contact-icon">@</div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>nishka1912@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-detail">
+                        <div class="contact-icon">P</div>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+91 9157104430</p>
+                        </div>
+                    </div>
+                    <div class="contact-detail">
+                        <div class="contact-icon">L</div>
+                        <div>
+                            <h4>LinkedIn</h4>
+                            <p>linkedin.com/in/nishkashah</p>
+                        </div>
+                    </div>
+                    <div class="contact-detail">
+                        <div class="contact-icon">B</div>
+                        <div>
+                            <h4>Business</h4>
+                            <p>Helse Healthcare Pvt Ltd</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form onsubmit="event.preventDefault(); alert('Thank you for your message. I will get back to you shortly.');">
+                        <div class="form-group">
+                            <label>Name</label>
+                            <input type="text" placeholder="Your name" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Email</label>
+                            <input type="email" placeholder="your@email.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Subject</label>
+                            <input type="text" placeholder="Partnership / Inquiry / Other" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Message</label>
+                            <textarea placeholder="Tell me about your inquiry..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn-submit">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-name">Nishka Shah</div>
+        <p>Pharmacy Student & Future Healthcare Operator | Helse Healthcare Pvt Ltd</p>
+        <div class="footer-links">
+            <a href="#about">About</a>
+            <a href="#helse">Helse Healthcare</a>
+            <a href="#bridge">The Bridge</a>
+            <a href="#vision">Vision</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </footer>
+
+    <script>
+        // Scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.bridge-card, .timeline-item, .feature-box, .highlight-item').forEach(el => {
+            el.classList.add('fade-in');
+            observer.observe(el);
+        });
+
+        // Navigation active state
+        const sections = document.querySelectorAll('section[id]');
+        const navLinks = document.querySelectorAll('.nav-links a');
+
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                if (scrollY >= sectionTop - 200) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.style.color = '';
+                if (link.getAttribute('href') === '#' + current) {
+                    link.style.color = 'var(--primary)';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
